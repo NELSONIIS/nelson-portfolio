@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nelson Raj | .NET Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Three.js for 3D graphics -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for smooth animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 3D WebGL Background Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Floating Tech Icons Background Layer -->
+    <div class="tech-bg-layer" id="tech-bg-layer"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-accent">N</span>elson<span class="logo-accent">.</span>
+        </div>
+        <div class="nav-links">
+            <a href="#about" class="nav-item">About</a>
+            <a href="#experience" class="nav-item">Experience</a>
+            <a href="#skills" class="nav-item">Skills</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#contact" class="nav-item nav-btn">Let's Talk</a>
+        </div>
+        <div class="menu-toggle" id="mobile-menu-btn">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="availability-badge">
+                <span class="availability-dot"></span> AVAILABLE FOR WORK
+            </div>
+            <div class="tagline">HELLO, I AM</div>
+            <h1 class="hero-name">Nelson Raj</h1>
+            <h2 class="hero-title">.NET Full Stack Developer</h2>
+            <p class="hero-location"><i class="fa-solid fa-location-dot"></i> Virudhchalam, Cuddalore, Tamil Nadu, India</p>
+            <div class="social-badges">
+                <span class="badge"><i class="fa-brands fa-linkedin"></i> 500+ Connections</span>
+                <span class="badge"><i class="fa-solid fa-users"></i> 630 Followers</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        
+        <!-- Right side glowing interactive profile picture -->
+        <div class="hero-profile-container">
+            <div class="profile-orbit-wrapper">
+                <div class="orbit-glow-circle circle-1"></div>
+                <div class="orbit-glow-circle circle-2"></div>
+                <div class="profile-circle-container">
+                    <img src="Nelsonprofile.jpg" alt="Nelson Raj" class="profile-circle-img">
+                </div>
+                <div class="floating-profile-card">
+                    <div class="floating-card-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="floating-card-text">
+                        <h6>Full Stack Engineer</h6>
+                        <p>2+ years of enterprise experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">01.</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead-text">
+                        Hi! I'm Nelson, a passionate .NET Full Stack Developer with 2+ years of professional experience.
+                    </p>
+                    <p>
+                        I specialize in building robust enterprise web applications using ASP.NET MVC, MVC Core, Web API, and MySQL. I have a strong track record of delivering end-to-end solutions, from database design to frontend implementation, ensuring high performance and scalability.
+                    </p>
+                    <p>
+                        My expertise includes real-time systems with <strong>SignalR &amp; WebSockets</strong>, live dashboards, payment webhook integrations (Razorpay, Easebuzz, Cashfree), and architecting systems using <strong>Clean Architecture</strong> patterns. I also integrate leading payment gateways and build scalable RESTful APIs, AI Chatbots, and comprehensive enterprise ERP platforms.
+                    </p>
+                </div>
+                <div class="about-interactive">
+                    <div class="info-card">
+                        <div class="info-item">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Virudhchalam, Cuddalore - 607 804</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email</span>
+                            <span class="info-value">nelsonat2002@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Phone</span>
+                            <span class="info-value">+91 9025438263</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Availability</span>
+                            <span class="info-value">Full-time</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">02.</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">May 2023 - Apr 2026</div>
+                    <div class="timeline-content">
+                        <h3 class="role-title">Full Stack Engineer</h3>
+                        <h4 class="company-name">LOYOLASOFT TECHNOLOGY PRIVATE LIMITED</h4>
+                        <p class="role-description">
+                            Architected and engineered enterprise web applications using C#, .NET Core, ASP.NET MVC, and modern JavaScript environments. Designed databases, optimized SQL queries, integrated APIs, and designed immersive front-end features.
+                        </p>
+                        <ul class="role-highlights">
+                            <li>Successfully delivered nearly 15 projects using ASP.NET MVC and MVC Core frameworks.</li>
+                            <li>Integrated 4 different payment gateways (Cashfree, Easebuzz, Razorpay, Juspay) including Webhook event handling for real-time payment status callbacks.</li>
+                            <li>Built real-time Live Dashboards using <strong>SignalR &amp; WebSockets</strong> — delivering instant data updates without page refresh.</li>
+                            <li>Architected scalable backend systems following <strong>Clean Architecture</strong> principles — separating Domain, Application, Infrastructure, and Presentation layers.</li>
+                            <li>Developed high-throughput RESTful Web APIs for mobile and web applications with <strong>JWT Bearer Token authentication</strong> and role-based authorization.</li>
+                            <li>Implemented secure token issuance, refresh token flows, claim-based identity, and relational schemas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Sub-section -->
+            <div class="section-header education-header">
+                <span class="section-number">03.</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2019 - 2022</div>
+                    <div class="timeline-content">
+                        <h3 class="role-title">BCA Computer Science</h3>
+                        <h4 class="company-name">DON BOSCO COLLEGE, YELAGIRI HILLS</h4>
+                        <p class="role-description">
+                            Completed Bachelor's degree in Computer Application with a strong foundation in software development, programming languages, and database systems. Gained deep core practical experience in OOP, DBMS, Web Technologies, and .NET stack paradigms.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">04.</span>
+                <h2 class="section-title">My Skills</h2>
+            </div>
+            <p class="skills-intro">I've worked with a wide range of technologies across the stack, allowing me to build complete solutions from concept to deployment.</p>
+            
+            <div class="skills-wrapper">
+                <!-- Frontend Development -->
+                <div class="skills-category">
+                    <h3 class="category-title"><i class="fa-solid fa-laptop-code"></i> Frontend Development</h3>
+                    <div class="skills-tags">
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">HTML / CSS</span>
+                            <span class="skill-level expert">Expert</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">jQuery</span>
+                            <span class="skill-level expert">Expert</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Bootstrap</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Angular</span>
+                            <span class="skill-level familiar">Familiar</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Development -->
+                <div class="skills-category">
+                    <h3 class="category-title"><i class="fa-solid fa-gears"></i> Backend Development</h3>
+                    <div class="skills-tags">
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">RESTful APIs & Web API</span>
+                            <span class="skill-level expert">Expert</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">.NET Frameworks</span>
+                            <span class="skill-level expert">Expert</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">C# Programming</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">ASP.NET MVC & Core</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">JWT Authentication</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Database Design & MySQL</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Real-time & Architecture -->
+                <div class="skills-category">
+                    <h3 class="category-title"><i class="fa-solid fa-bolt"></i> Real-time & Architecture</h3>
+                    <div class="skills-tags">
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">SignalR & Real-Time Systems</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Real-Time Dashboards</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Payment Gateway Webhooks</span>
+                            <span class="skill-level expert">Expert</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Clean Architecture</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Productivity -->
+                <div class="skills-category">
+                    <h3 class="category-title"><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Productivity</h3>
+                    <div class="skills-tags">
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-level expert">Expert</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Azure Cloud</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Microsoft Excel</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Canva Design</span>
+                            <span class="skill-level proficient">Proficient</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & Intelligent Systems -->
+                <div class="skills-category">
+                    <h3 class="category-title"><i class="fa-solid fa-brain"></i> AI &amp; Intelligent Systems</h3>
+                    <div class="skills-tags">
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">RAG (Retrieval-Augmented Generation)</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Semantic Kernel</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Vector Embeddings</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Vector Database (pgvector)</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">PostgreSQL</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fa-solid fa-check"></i>
+                            <span class="skill-name">Microsoft AI Extensions</span>
+                            <span class="skill-level advanced">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">05.</span>
+                <h2 class="section-title">My Projects</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card project-card--featured">
+                    <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3 class="project-title">RAG-Based AI Chatbot</h3>
+                    <p class="project-desc">Enterprise AI Chatbot built with Retrieval-Augmented Generation (RAG) — uses vector embeddings and pgvector on PostgreSQL for semantic search, delivering accurate, context-aware responses via Semantic Kernel and Microsoft AI Extensions.</p>
+                    <div class="project-tech">
+                        <span>Semantic Kernel</span>
+                        <span>RAG</span>
+                        <span>pgvector</span>
+                        <span>PostgreSQL</span>
+                        <span>ASP.NET Core</span>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3 class="project-title">Certificate Maker</h3>
+                    <p class="project-desc">An automated bulk certificate generator system for styling, rendering, and distributing beautiful secure documents using custom templates.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET MVC</span>
+                        <span>PDF Generation</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-store"></i></div>
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-desc">A full-featured digital enterprise store with advanced inventory modules, multi-level product management, user cart systems, and transactional databases.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET MVC</span>
+                        <span>Web API</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-credit-card"></i></div>
+                    <h3 class="project-title">Payment Integration Hub</h3>
+                    <p class="project-desc">Robust processing system providing centralized API abstraction and secure checkout layers for Cashfree, Easebuzz, Razorpay, and Juspay checkouts.</p>
+                    <div class="project-tech">
+                        <span>.NET Core</span>
+                        <span>Web API</span>
+                        <span>Razorpay</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-school"></i></div>
+                    <h3 class="project-title">AI English Trainer</h3>
+                    <p class="project-desc">Interactive web application built with AI interfaces designed to practice, grade, and feedback real-time speaking and written speech exercises.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET Core</span>
+                        <span>AI API</span>
+                        <span>JS</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-building-user"></i></div>
+                    <h3 class="project-title">Comprehensive ERP Software</h3>
+                    <p class="project-desc">Integrated dashboard platform built to manage accounting schedules, employee tracks, database triggers, and operations for modern agencies.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET MVC</span>
+                        <span>MySQL</span>
+                        <span>Entity Fw</span>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card project-card--featured">
+                    <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3 class="project-title">Real-time Live Dashboard</h3>
+                    <p class="project-desc">Enterprise-grade live analytics dashboard powered by SignalR &amp; WebSockets — delivering instant KPI updates, live charts, and real-time alerts without page refresh.</p>
+                    <div class="project-tech">
+                        <span>SignalR</span>
+                        <span>WebSockets</span>
+                        <span>ASP.NET Core</span>
+                        <span>JS Charts</span>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-webhook"></i></div>
+                    <h3 class="project-title">Payment Webhook Engine</h3>
+                    <p class="project-desc">Secure webhook handler for Razorpay, Easebuzz, and Cashfree — validating HMAC signatures, processing real-time payment events, and updating transaction states reliably.</p>
+                    <div class="project-tech">
+                        <span>Razorpay</span>
+                        <span>Easebuzz</span>
+                        <span>Cashfree</span>
+                        <span>.NET Core</span>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="project-title">JWT Auth & Security Layer</h3>
+                    <p class="project-desc">Robust API security system using JWT Bearer tokens — featuring token issuance, refresh token rotation, role-based claims authorization, and middleware-level route protection.</p>
+                    <div class="project-tech">
+                        <span>JWT</span>
+                        <span>ASP.NET Core</span>
+                        <span>Web API</span>
+                        <span>Role Auth</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">06.</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's create something great together</h3>
+                    <p>Have an interesting project, custom API setup, database challenge, or full-stack pipeline in mind? Let's connect.</p>
+                    <div class="contact-links">
+                        <a href="https://github.com/nelsoniis" target="_blank" class="contact-item">
+                            <i class="fa-brands fa-github"></i> github.com/nelsoniis
+                        </a>
+                        <a href="https://www.linkedin.com/in/nelson-raj-81a939245/" target="_blank" class="contact-item">
+                            <i class="fa-brands fa-linkedin"></i> linkedin.com/in/nelson-raj-81a939245
+                        </a>
+                        <a href="mailto:nelsonat2002@gmail.com" class="contact-item">
+                            <i class="fa-solid fa-envelope"></i> nelsonat2002@gmail.com
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent! (Mock demo)');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Nelson Raj. Made with passion & precision.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
